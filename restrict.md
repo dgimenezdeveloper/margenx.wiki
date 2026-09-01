@@ -3,7 +3,9 @@
 
 En una base de datos relacional (PostgreSQL), cuando una tabla tiene una relación en árbol:
 
-$$\text{Account} \xrightarrow{\text{CASCADE}} \text{Ingredient} \xrightarrow{\mathbf{RESTRICT}} \text{ProductIngredient} \xleftarrow{\text{CASCADE}} \text{Product} \xleftarrow{\text{CASCADE}} \text{Account}$$
+
+<img width="851" height="81" alt="image" src="https://github.com/user-attachments/assets/9231a899-d419-4a4c-868f-588070939c01" />
+
 
 Si ponés `RESTRICT` en la base de datos:
 1. Cuando un usuario de la panadería quiera borrar un insumo suelto, Postgres lo frena (lo cual parece bueno).
