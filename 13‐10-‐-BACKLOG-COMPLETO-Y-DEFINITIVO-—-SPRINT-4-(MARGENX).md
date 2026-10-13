@@ -35,7 +35,7 @@
 
 ---
 
-### [SPRINT4-BE-01] Cierre Definitivo de Recálculo en Cascada y Guarda Zero-Variation (#28)
+### !!NO CREAR ESTA CORRESPONDE A LA ISSUE 28 ABIERTA EN EL TABLERO - [SPRINT4-BE-01] Cierre Definitivo de Recálculo en Cascada y Guarda Zero-Variation (#28)
 **[Metadatos del Tablero]**
 * **Assignee:** Mauricio Barreras (@Mau-bar-iva)
 * **Start Date:** 10/10/2026
