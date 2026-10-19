@@ -1,6 +1,4 @@
-**sprint actual: sprint 4**
-
-Como **Scrum Master Senior** y **Lead Backend Senior**, he evaluado el estado operativo del tablero Kanban de GitHub Projects v2, el modelo relacional en Prisma y los contratos vigentes del repositorio a la fecha (Sprint 4 en curso, 19 de Octubre de 2026).
+He evaluado el estado operativo del tablero Kanban de GitHub Projects v2, el modelo relacional en Prisma y los contratos vigentes del repositorio a la fecha (Sprint 4 en curso, 19 de Octubre de 2026).
 
 ---
 
