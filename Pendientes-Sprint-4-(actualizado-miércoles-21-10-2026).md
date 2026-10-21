@@ -29,8 +29,6 @@ Contexto: freeze jueves 22/10 18:00, regresión viernes 23, release v0.5.0 + Ent
 - Si la entrega incluye usuarios/contraseñas de prueba, dejar claro que son de un entorno de prueba y que no se reutilizan en producción ni con datos de clientes reales.
 
 ## Resto del sprint
-- Fede: corregir #211 (solape de toasts, 5000→4000 ms) y re-pedir review.
-- Mauri: abrir PR de #202.
 - Lean: #176 ahora, #175 después de #211, luego #177.
 - Jueves mediodía: decidir si #202 y #203 entran o se cortan. 18:00 freeze.
 - Viernes: regresión, docs de Fede, preparación del release de Darío (pg_dump, PR develop→main, tag, deploy, smoke test).
