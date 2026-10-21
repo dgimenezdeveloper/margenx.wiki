@@ -8,8 +8,6 @@ Contexto: freeze jueves 22/10 18:00, regresión viernes 23, release v0.5.0 + Ent
 - Workflow en n8n: queda el ORIGINAL con la versión de la rama 171, sin publicar. Existe una "copy" con la versión vieja como respaldo.
 
 ## Hasta que Lean apruebe #207
-- [ ] Borrar el archivo ingesta-listas-207.json del repo local (hecho).
-- [x] crontab del VPS confirmado: monitor-memory.sh cada 5 min (se invoca con /bin/bash).
 - [ ] Rotar secretos expuestos al pegar el .env en el chat: webhooks de Discord (2), password IMAP (también en la credencial de n8n) e INTERNAL_WEBHOOK_SECRET. Dejar para después del release: POSTGRES_PASSWORD y CLERK_SECRET_KEY. No rotar N8N_ENCRYPTION_KEY sin plan (rompe las credenciales guardadas). Verificar que el puerto 5435 de Postgres no esté expuesto.
 - [ ] Con OK del usuario: reasignar #181 a Fede y crear la issue de release T-REL-1 para Darío.
 - [ ] Con OK del usuario: crear issue Sprint 5 "Rediseño del mail de resumen de ingesta" (contenido accionable, no listar NOT_FOUND como error, "1 fila/N filas", estilos de MargenX, plantilla compartida con alertas-margen).
