@@ -13,7 +13,8 @@ git merge origin/develop
 
 #### 2. Actualizar sus archivos `.env` locales (Frontend y Backend)
 Las claves de Clerk cambiaron a la nueva cuenta institucional. 
-Les deje los archivo en canal de ds.
+Les deje los archivo en canal de ds "CREDENCIALES".
+Ademas les dejo los key id de clrek en otro archivo tmabien por las dudas.
 
 #### 3. Formatear y re-sembrar la Base de Datos Local (Vital)
 Como actualizamos los IDs de Clerk vinculados en los scripts de seed de Panadería y Demo, **deben formatear su base de datos local** para que se recree con los identificadores limpios y correctos:
