@@ -33,7 +33,7 @@ Las frases son una guía para decirlas con las propias palabras, no para leerlas
 
 ### 1:30 — El problema real (Daro, 2 min)
 
-> "Esto no lo inventamos. Lean es dueño de Química GyJ, un comercio de verdad. Con sus costos reales, MargenX encontró dos productos que se estaban vendiendo debajo del margen que el propio dueño se había puesto: el suavizante dejaba 28 % cuando él quería 40. Nadie se había dado cuenta."
+> "Esto no lo inventamos. Lean es dueño de Química GyJ, un comercio de verdad. Con sus costos reales, MargenX encontró dos productos que se estaban vendiendo debajo del margen: el suavizante dejaba 28 % cuando él quería 40. Nadie se había dado cuenta."
 
 Lámina "Lo que encontramos en los comercios": listas en formatos distintos, compra por bulto y receta en gramos, el empleado no debería ver los costos.
 
